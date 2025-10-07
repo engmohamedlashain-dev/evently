@@ -1,0 +1,14 @@
+{
+
+    "language" : "Language",
+    "them"     : "Them",
+    "dark"     : "Dark",
+     "light"   : "Light",
+     "arabic"  : "Arabic",
+     "engliesh":"Engliesh",
+      "logout":"Logout",
+      "home":"Home",
+     "map":"Maps",
+     "favorite":"Favorite",
+     "profile":"profile"
+}
