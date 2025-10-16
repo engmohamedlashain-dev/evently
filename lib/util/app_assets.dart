@@ -23,15 +23,18 @@ class AppAssets {
   static const String eventGaming = 'assets/images/event_gaming.png';
   static const String eventHoliday = 'assets/images/event_holiday.png';
   static const String eventSport = 'assets/images/event_sport.png';
+  static const String iconTheme = 'assets/images/Vector.png';
 
 
   static const String busniess = 'assets/images/busmess.png';
   static const String entertnment = 'assets/images/entertnement.png';
   static const String genral = 'assets/images/genral.png';
   static const String helth = 'assets/images/helth.png';
-  static const String scaince = 'assets/images/scince.png';
+  static const String scaince = 'assets/images/event_birthday.png';
   static const String sports = 'assets/images/sport.png';
   static const String tecnology = 'assets/images/tecnology.png';
+  static const String googleicon = 'assets/images/googleicon.png';
+
 
 }
 

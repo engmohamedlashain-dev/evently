@@ -1,10 +1,14 @@
 import 'package:evently/provider/language_provider.dart';
 import 'package:evently/provider/theme_provider.dart';
 import 'package:evently/ui/home_screen.dart';
+import 'package:evently/ui/logain_page/logain_page.dart';
+import 'package:evently/util/app_routes.dart';
 import 'package:evently/util/app_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_gen/gen_l10n/app_localizations.dart';
 import 'package:provider/provider.dart';
+
+import 'ui/rgister_page/register_page.dart';
 
 void main() {
   //بنضيف changenotiferprovider ikh
@@ -31,10 +35,14 @@ class MyApp extends StatelessWidget {
       supportedLocales: AppLocalizations.supportedLocales,
       debugShowCheckedModeBanner: false,
       locale: Locale(languageProvider.applanguage),
-      initialRoute: HomeScreen.routename,
+      initialRoute: AppRoutes.logainRoutename,
 
       routes: {
-        HomeScreen.routename: (context) => HomeScreen()
+       AppRoutes.homeRoutename:(_)=>HomeScreen(),
+        AppRoutes.logainRoutename:(_)=>LogainPage(),
+        AppRoutes.registerRoutename:(_)=>RegisterPage(),
+
+
       },
       theme: AppTheme.lighttheme,
       darkTheme: AppTheme.darktheme,

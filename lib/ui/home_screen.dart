@@ -20,8 +20,9 @@ class _HomeScreenState extends State<HomeScreen> {
   int selectIndex = 0;
   List<Widget> Tbs=[
     HomePage(),
-    LovePage(),
     MapPage(),
+    LovePage(),
+
     ProfileTab(),
 
   ];

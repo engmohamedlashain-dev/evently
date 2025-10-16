@@ -10,4 +10,7 @@ class AppColors {
   static const Color offWhite = Color(0xFFF4EBDC);
   static const Color red = Color(0xFFFF5659);
 
+
+
+
 }

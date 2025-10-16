@@ -1,6 +1,7 @@
 {
 
     "language":"اللغه",
+     "welcome_back":"مرحبا بك مجددا",
     "them":"المظهر",
     "dark":"ليلي",
      "light":"نهاري",
@@ -10,6 +11,15 @@
      "home":"الرئيسيه",
      "map":"خريطه",
      "favorit":"المفضله",
-     "profile":"الحساب"
+     "profile":"الحساب",
+     "all": "الكل",
+       "sport": "رياضة",
+       "birthDay": "عيد ميلاد",
+       "gaming": "ألعاب",
+       "exhabition": "معرض",
+       "bookClub": "نادي الكتاب",
+       "holiday": "اجازة",
+       "eating": "الطعام",
+       "search": " ابحث عن حدث"
 
 }

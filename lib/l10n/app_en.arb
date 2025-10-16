@@ -2,6 +2,7 @@
 
     "language" : "Language",
     "them"     : "Them",
+     "welcome_back"     : "Welcome Back",
     "dark"     : "Dark",
      "light"   : "Light",
      "arabic"  : "Arabic",
@@ -10,5 +11,14 @@
       "home":"Home",
      "map":"Maps",
      "favorite":"Favorite",
-     "profile":"profile"
+     "profile":"profile",
+     "all": "All",
+       "sport": "Sport",
+       "birthDay": "Birthday",
+       "gaming": "Gaming",
+       "exhabition": "Exhibition",
+       "bookClub": "Book Club",
+       "holiday": "Holiday",
+       "eating": "Eating",
+       "search": " Search for Event"
 }
