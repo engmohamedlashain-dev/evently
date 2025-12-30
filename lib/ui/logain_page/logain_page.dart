@@ -119,7 +119,7 @@ TextEditingController passwordController=TextEditingController(text: '23456789')
 
                             CoustomElevatedBoutton(onpressed: () {
                                    login();
-                            },
+ },
                                 bouttontext: 'Login'
                             ),
                             Row(
@@ -190,6 +190,7 @@ margin: EdgeInsets.symmetric(
                                   SizedBox(width: width*.02,),
                                   Text('Login With Google',style:
                                   AppStyle.bold20primry,),
+
 
                                 ],
                               ),

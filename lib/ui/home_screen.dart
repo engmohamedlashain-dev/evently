@@ -3,6 +3,7 @@ import 'package:evently/ui/home/tabs/love/love_page.dart';
 import 'package:evently/ui/home/tabs/map/map_page.dart';
 import 'package:evently/ui/home/tabs/profile/profile_tab.dart';
 import 'package:evently/util/app_assets.dart';
+import 'package:evently/util/app_routes.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_gen/gen_l10n/app_localizations.dart';
 
@@ -75,6 +76,7 @@ backgroundColor: Theme.of(context).primaryColor,
 ]),
 
         floatingActionButton: FloatingActionButton(
+
           backgroundColor: Theme.of(context).primaryColor,
           shape:
 
@@ -86,7 +88,9 @@ backgroundColor: Theme.of(context).primaryColor,
             ),
             borderRadius: BorderRadius.circular(50)
           ),
-          onPressed: () {},
+          onPressed: () {
+            Navigator.of(context).pushNamed(AppRoutes.addeventRoutename);
+          },
           child: Icon(
             Icons.add,
             size: 30,

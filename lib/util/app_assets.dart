@@ -18,11 +18,17 @@ class AppAssets {
   static const String splash = 'assets/images/splash.png';
   static const String icEg = 'assets/images/ic_eg.png';
   static const String icUsa = 'assets/images/ic_usa.png';
+
   static const String eventBirthday = 'assets/images/event_birthday.png';
   static const String eventBookingClub = 'assets/images/event_booking_club.png';
   static const String eventGaming = 'assets/images/event_gaming.png';
   static const String eventHoliday = 'assets/images/event_holiday.png';
   static const String eventSport = 'assets/images/event_sport.png';
+  static const String eventehabition = 'assets/images/exhabition.png';
+  static const String eventeeating = 'assets/images/eating.png';
+  static const String eventeworkshop = 'assets/images/work_shop.png';
+  static const String eventemeeting = 'assets/images/Bookk Club.png';
+
   static const String iconTheme = 'assets/images/Vector.png';
 
 

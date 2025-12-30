@@ -32,11 +32,6 @@ class _HomePageState extends State<HomePage> {
       AppLocalizations.of(context)!.holiday,
       AppLocalizations.of(context)!.eating,
 
-
-
-
-
-
     ];
     var height =MediaQuery.of(context).size.height;
     var width =MediaQuery.of(context).size.width;
@@ -150,7 +145,13 @@ title: Row(
                 },
                 tabs:
             listEventTabs.map((eventName){
-              return TabbarListview(isSelect: selectIndex == listEventTabs.indexOf(eventName),
+              return TabbarListview(
+                  isSelect: selectIndex == listEventTabs.indexOf(eventName),
+                  selectedngcolor: AppColors.white,
+                  seletedtextStyle: AppStyle.medium16primary,
+                  unseletedtextStyle: AppStyle.medium16white,
+
+
                   eventName: eventName);
             }
             ).toList()

@@ -7,7 +7,19 @@ import 'package:flutter/material.dart';
 class TabbarListview extends StatelessWidget {
   bool isSelect;
   String eventName;
-   TabbarListview({super.key, required this.isSelect ,required this.eventName});
+  Color? borderColor;
+  Color selectedngcolor;
+  TextStyle seletedtextStyle;
+  TextStyle unseletedtextStyle;
+
+   TabbarListview({super.key, required this.isSelect ,required this.eventName
+   ,this.borderColor
+,required this.selectedngcolor
+     ,required this.seletedtextStyle
+     ,required this.unseletedtextStyle
+
+
+   });
 
   @override
   Widget build(BuildContext context) {
@@ -24,18 +36,20 @@ class TabbarListview extends StatelessWidget {
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(46),
         border: Border.all(
-          color: Theme.of(context).focusColor,
+          color: borderColor?? Theme.of(context).focusColor,
           width: 2
         ),
 
-        color: isSelect?Theme.of(context).focusColor:
+        color: isSelect?selectedngcolor:
             Colors.transparent
 
       ),
       child:Text(eventName,
-      style: isSelect?Theme.of(context).textTheme.headlineMedium:
+      style:
+      isSelect?
+      seletedtextStyle:
 
-        Theme.of(context).textTheme.headlineSmall
+      unseletedtextStyle
       ) ,
     );
   }

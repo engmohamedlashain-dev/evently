@@ -1,5 +1,6 @@
 import 'package:evently/provider/language_provider.dart';
 import 'package:evently/provider/theme_provider.dart';
+import 'package:evently/ui/home/tabs/add_event/add_event.dart';
 import 'package:evently/ui/home_screen.dart';
 import 'package:evently/ui/logain_page/logain_page.dart';
 import 'package:evently/util/app_routes.dart';
@@ -35,12 +36,13 @@ class MyApp extends StatelessWidget {
       supportedLocales: AppLocalizations.supportedLocales,
       debugShowCheckedModeBanner: false,
       locale: Locale(languageProvider.applanguage),
-      initialRoute: AppRoutes.logainRoutename,
+      initialRoute: AppRoutes.homeRoutename,
 
       routes: {
        AppRoutes.homeRoutename:(_)=>HomeScreen(),
         AppRoutes.logainRoutename:(_)=>LogainPage(),
         AppRoutes.registerRoutename:(_)=>RegisterPage(),
+        AppRoutes.addeventRoutename:(_)=>AddEvent(),
 
 
       },

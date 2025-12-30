@@ -6,7 +6,7 @@ typedef  Onvalidator = String? Function(String?)?;
 class CoustomFormFiled extends StatelessWidget {
   Color borderSideColor;
   String? hintText;
-
+  int? maxline;
   TextStyle? hintStyle;
   String? labelText;
   TextStyle? labelStyle;
@@ -30,6 +30,7 @@ class CoustomFormFiled extends StatelessWidget {
      this.obscureText= false,
      this.keyBordTyype =TextInputType.text,
      this.obscuringCharacter,
+     this.maxline,
 
    });
 
@@ -42,10 +43,10 @@ class CoustomFormFiled extends StatelessWidget {
       Padding(
         padding: EdgeInsets.symmetric(
           vertical: height*.01,
-          horizontal: width*.04
+
       ),
         child: TextFormField(
-
+           maxLines: maxline?? 1,
           decoration: InputDecoration(
             enabledBorder:buildDecorationInput(borderSideColor: borderSideColor),
             focusedBorder:buildDecorationInput(borderSideColor: borderSideColor),
